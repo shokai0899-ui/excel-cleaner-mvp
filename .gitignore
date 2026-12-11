@@ -1,0 +1,43 @@
+# --- Python 仮想環境 ---
+.venv/
+venv/
+env/
+
+# --- Python キャッシュ・ビルド成果物 ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- 秘密情報（絶対にコミットしない） ---
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# --- 一時的な出力・実データ（企業データの誤コミット防止） ---
+output/
+tmp/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+~$*
+# サンプル/テスト用データだけは明示的に許可
+!sample_data/**
+!tests/fixtures/**
+
+# --- OS 固有ファイル ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- エディタ ---
+.vscode/
+.idea/

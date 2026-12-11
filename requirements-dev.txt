@@ -1,0 +1,3 @@
+# 開発時のみ必要なパッケージ（本番には不要）
+-r requirements.txt
+pytest==9.2.0

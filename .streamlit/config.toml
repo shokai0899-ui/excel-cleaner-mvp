@@ -1,0 +1,21 @@
+# Streamlit 設定（このファイルは公開されても問題ない内容のみ記載）
+
+[theme]
+base = "light"
+primaryColor = "#1E3A5F"              # 紺：ボタン・強調色
+backgroundColor = "#FFFFFF"           # 白：メイン背景
+secondaryBackgroundColor = "#F3F6FA"  # 淡いグレー青：サイドバー・入力欄
+textColor = "#1F2937"                 # 濃いグレー：本文
+font = "sans serif"
+
+[server]
+maxUploadSize = 50        # アップロード上限 (MB)
+maxMessageSize = 200      # ブラウザへ送るデータ上限 (MB)
+enableXsrfProtection = true
+runOnSave = true          # ファイル保存時に自動リロード（ローカル開発用）
+
+[browser]
+gatherUsageStats = false  # 利用統計を送信しない
+
+[client]
+toolbarMode = "minimal"   # 開発者向けメニューを一般ユーザーに見せない
