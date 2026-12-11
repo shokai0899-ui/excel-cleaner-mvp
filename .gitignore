@@ -41,3 +41,6 @@ desktop.ini
 # --- エディタ ---
 .vscode/
 .idea/
+
+# --- ローカル専用ファイル（リポジトリに含めない） ---
+CLAUDE.md
